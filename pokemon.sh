@@ -2,8 +2,9 @@
 # by discomanfulanito, optimized to support full pokemon lists
 # for everyone — as code should be
 
+POKEMON_LIST_PATH="/path/of/the/pokemon.txt"
 # URL to your pokemon list (or local file path)
-POKEMON_LIST_URL="${1:-$HOME/.config/scripts/pokemon.txt}"
+POKEMON_LIST_URL="${1:-$POKEMON_LIST_PATH}"
 
 # Change with your fetcher
 FETCHER="${FETCHER:-fastfetch}"

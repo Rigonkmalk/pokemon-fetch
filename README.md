@@ -46,8 +46,7 @@ brew install fastfetch
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/pokemon-fetch.git
-cd pokemon-fetch
+git clone https://github.com/yourusername/pokemon-fetch.git;cd pokemon-fetch
 ```
 
 2. Make the script executable:

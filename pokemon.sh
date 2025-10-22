@@ -2,9 +2,8 @@
 # by discomanfulanito, optimized to support full pokemon lists
 # for everyone — as code should be
 
-POKEMON_LIST_PATH="/path/of/the/pokemon.txt"
 # URL to your pokemon list (or local file path)
-POKEMON_LIST_URL="${1:-$POKEMON_LIST_PATH}"
+POKEMON_LIST_URL="${1:-$HOME/LOCAL_PATH/pokemon.txt}"
 
 # Change with your fetcher
 FETCHER="${FETCHER:-fastfetch}"
@@ -35,7 +34,7 @@ get_random_pokemon() {
 }
 
 # Gets a sprite via pokeget
-sprite=$(pokeget "$(get_random_pokemon)" --hide-name)
+sprite=$(pokeget "$(get_random_pokemon)")
 
 # Gets sprite's height
 height=$(echo "$sprite" | wc -l)
